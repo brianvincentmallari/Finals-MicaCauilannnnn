@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffd9e6;
+    color: #f14bb2;
+    line-height: 2.8;
+}
+
+header {
+    background-color: #ad1457;
+    color: white;
+    padding: 15px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e9b7d6;
+}
+
+.hero {
+    background-color: #ffa8c5;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero img {
+    width: 300px;
+    height: 300px;
+    border-radius: 70%;
+    border: 5px solid white;
+    object-fit: cover;
+    margin-bottom: 5px;
+}
+
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.skills {
+    margin-bottom: 15px;
+}
+
+.bar {
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    background-color: #ff80ab;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+
+footer {
+    background-color: #ad1457;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin-top: 20px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+form button {
+    background-color: #ad1457;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero {
+        padding: 50px 10px;
+    }
+}
